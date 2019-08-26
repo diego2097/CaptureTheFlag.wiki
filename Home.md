@@ -23,7 +23,9 @@ Juego multijugador web, de plataformas,  donde cada jugador debe competir por ca
 - SuperSalto: Este poder duplica la capacidad de salto del jugador. 
 
 ## Imágenes
- 
+
+### Diagrama de clases
+ [](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/Diagrama%20de%20clases.PNG) 
 
 ## Historias de usuario 
 - [taiga](https://tree.taiga.io/project/dcifuentesr-capture-the-flag-arsw-2019-2/backlog)
