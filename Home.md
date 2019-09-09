@@ -25,8 +25,10 @@ Juego multijugador web, de plataformas,  donde cada jugador debe competir por ca
 ## Imágenes
 
 ### Diagrama de clases
- ![alt text](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/Diagrama%20de%20clases.PNG) 
+ ![alt text](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/Diagrama%20de%20clases.PNG)
 
+### Modelo del juego
+![alt text](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/fondo-negro-2.jpg)
 ## Historias de usuario 
 - [taiga](https://tree.taiga.io/project/dcifuentesr-capture-the-flag-arsw-2019-2/backlog)
 
