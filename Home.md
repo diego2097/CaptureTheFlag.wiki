@@ -12,22 +12,31 @@ Juego de plataformas basado en capturar la bandera, varios jugadores compiten po
 
 ## Descripción 
 
-Juego multijugador web, de plataformas,  donde cada jugador debe competir por capturar la bandera del mapa. En este se encontraran poderes distribuidos aleatoriamente que cada jugador puede obtener para así afectar el rendimiento de los demás o beneficiarse de estos para así mejorar sus probabilidades de conseguir la bandera, cada partida contara con maximo 5 jugadores y minimo 2. Este juego se desarrollara en java para el backend, html5 y javascript para el frontend y maven para gestionar el proyecto.
+Juego multijugador web, de plataformas,  donde cada jugador debe competir por capturar la bandera del mapa. En este se encontraran poderes distribuidos aleatoriamente que cada jugador puede obtener para así afectar el rendimiento de los demás o beneficiarse de estos para así mejorar sus probabilidades de conseguir la bandera, cada jugador tendra 100 puntos de vida donde al morir reaparecerán después de 3 segundos, cada partida contara con maximo 5 jugadores y minimo 2. Este juego se desarrollara en java para el backend, html5 y javascript para el frontend y maven para gestionar el proyecto.
 ## Poderes
-- Gancho: Cuando un cazador utiliza este poder lanza un gancho que atrapa a otro jugador y lo atrae a su posición.  
-- Velocidad: Este poder aumenta la velocidad del jugador en un 50%.
-- Destrucción: Este poder derriba una plataforma seleccionada. 
-- Congelar: Este poder congela a un jugador por 3 segundos. 
-- Invertir: Este poder invierte los controles de movimiento del jugador por 4 segundos.
+### Contra el enemigo
+- disparo: Todos tienen el este poder el cual inflige 20 puntos de daño.
+- Gancho: Cuando un cazador utiliza este poder lanza un gancho que atrapa a otro jugador y lo atrae a su posición e inflige 40 puntos de daño.
+- Destrucción: Este poder derriba una plataforma seleccionada.
+- Congelar: Este poder congela a un jugador por 2 segundos e inflige 30 puntos de daño.
+- Invertir: Este poder invierte los controles de movimiento del jugador por 3 segundos.
 - Empujar: Este poder empuja al jugador/es que estén en el área de efecto.
-- SuperSalto: Este poder duplica la capacidad de salto del jugador. 
+- Headshot: Este poder mata de un tiro al enemigo.
+
+### Beneficio
+Estos poderes se encuentran en forma de frasco en el mapa dando los siguientes beneficios:
+- Cura: Cura al personaje 20 puntos de vida.
+- Velocidad: Este poder aumenta la velocidad del jugador en un 50%.
+- SuperSalto: Este poder duplica la capacidad de salto del jugador.
 
 ## Imágenes
 
 ### Diagrama de clases
+
  ![alt text](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/Diagrama%20de%20clases.PNG)
 
 ### Modelo del juego
+
 ![alt text](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/fondo-negro-2.jpg)
 ## Historias de usuario 
 - [taiga](https://tree.taiga.io/project/dcifuentesr-capture-the-flag-arsw-2019-2/backlog)
