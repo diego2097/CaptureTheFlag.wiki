@@ -50,6 +50,10 @@ Estos poderes se encuentran en forma de frasco en el mapa dando los siguientes b
 
  ![alt text](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/Component-Diagram.png)
 
+### Diagrama de base de datos
+
+ ![alt text](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/DataBase.png)
+
 ### Modelo del juego
 
 ![alt text](https://github.com/diego2097/CaptureTheFlag/blob/master/pictures/fondo-negro-2.jpg)
