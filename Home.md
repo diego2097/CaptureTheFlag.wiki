@@ -21,7 +21,7 @@ Juego multijugador web, de plataformas,  donde cada jugador debe competir por ca
 - Derecha: d
 
 ### Mira:
-- Movimiento: Mouse
+- Apuntar: Mouse
 - Disparo: click derecho
 
 ## Poderes
